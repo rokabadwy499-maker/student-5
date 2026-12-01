@@ -1,0 +1,179 @@
+/* ==========================
+   1. General Settings
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #202b3c;
+    line-height: 1.6;
+}
+
+/* ==========================
+   2. Header
+========================== */
+
+header {
+    background-color: #14243a;
+    color: white;
+    border-radius: 0 0 18px 18px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #e5bd67;
+}
+
+header p {
+    margin-top: 8px;
+    color: #d5dce5;
+}
+
+/* ==========================
+   3. Dashboard Cards
+========================== */
+
+.card {
+    border: none;
+    border-radius: 14px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(20, 36, 58, 0.07);
+}
+
+section.card {
+    margin-top: 10px;
+}
+
+section.card h2 {
+    color: #14243a;
+    font-weight: bold;
+}
+
+.row .card {
+    border-top: 4px solid #d6ad55;
+}
+
+.row .card h6 {
+    color: #667085;
+    font-size: 14px;
+}
+
+.row .card h3 {
+    color: #14243a;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* ==========================
+   4. Form
+========================== */
+
+.form-label {
+    font-weight: bold;
+    color: #344054;
+}
+
+.form-control {
+    padding: 11px;
+    border-radius: 8px;
+    border: 1px solid #d0d5dd;
+}
+
+.form-control:focus {
+    border-color: #c49a43;
+    box-shadow: 0 0 0 3px rgba(196, 154, 67, 0.15);
+}
+
+/* ==========================
+   5. Buttons
+========================== */
+
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #14243a;
+    border-color: #14243a;
+}
+
+.btn-primary:hover {
+    background-color: #203a5c;
+    border-color: #203a5c;
+}
+
+.btn-success {
+    background-color: #26734d;
+    border-color: #26734d;
+}
+
+/* ==========================
+   6. Students Table
+========================== */
+
+.table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #14243a;
+    color: white;
+    padding: 13px 8px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 12px 8px;
+}
+
+/* ==========================
+   7. Grace Committee
+========================== */
+
+#graceReport {
+    background-color: #f8f9fc;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+#graceReport h4,
+#graceReport h5 {
+    color: #14243a;
+    font-weight: bold;
+}
+
+#graceReport li {
+    margin-bottom: 10px;
+}
+
+/* ==========================
+   8. Responsive Design
+========================== */
+
+@media (max-width: 576px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    section.card {
+        padding: 18px !important;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+}
